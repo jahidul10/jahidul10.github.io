@@ -8,11 +8,13 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>6100 Main Street,  </p>
-    <p>O'Connor OES B85 </p> 
-    <p>Department of ECE, </p>
-    <p>Rice University</p>
+    more_info: >
+    <div style="text-align: center;">
+      <p>6100 Main Street,</p>
+      <p>O'Connor, OES B85</p>
+      <p>Department of ECE,</p>
+      <p>Rice University</p>
+    </div>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
