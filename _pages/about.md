@@ -2,7 +2,7 @@
 layout: about
 title: About Me
 permalink: /
-subtitle: Ph.D. Student · <a href='https://www.ece.rice.edu/'>Electrical and Computer Engineering</a>, Rice University
+subtitle: Ph.D. Student · <a href='https://profiles.rice.edu/student/md-jahidul-hoq-emon'>Electrical and Computer Engineering</a>, Rice University
 
 profile:
   align: right
