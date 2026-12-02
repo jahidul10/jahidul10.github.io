@@ -1,6 +1,6 @@
 ---
 layout: page
-title: experience
+title: Experiences
 permalink: /experience/
 description: Research and professional experience
 nav: true
