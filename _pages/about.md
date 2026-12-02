@@ -27,17 +27,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in **Electrical and Computer Engineering at Rice University**, advised by Prof. Yuji Zhao. My research is in **nonlinear optics and nanophotonics**, with a focus on thin-film lithium tantalate for compact, efficient frequency conversion.
+I am a Ph.D. student in Electrical and Computer Engineering at Rice University, specializing in integrated photonics, wide-bandgap semiconductors, and nanophotonic devices. My research bridges computational modeling, nanofabrication, and experimental characterization, with a focus on nonlinear optics, metasurfaces, and emerging photonic platforms.
 
-My current work centers on **second-harmonic generation (SHG)** in X-cut lithium tantalate–on-insulator (LT/SiO₂/Si) thin films. I characterize these films with spectroscopic ellipsometry and power-dependent SHG measurements using a pulsed 800 nm laser, and use the results to extract the film's second-order nonlinear susceptibility, χ⁽²⁾. Building on this, I design and fabricate **lithium tantalate metasurfaces** that support electric and magnetic dipole resonances near 800 nm, with the goal of enhancing nonlinear light–matter interaction at the nanoscale.
-
-My work spans the full research cycle: electromagnetic simulation and design, nanofabrication and SEM characterization, optical measurement, and data analysis.
+I am passionate about scientific computing, Python-based automation, electromagnetic simulations, and developing computational tools to solve complex engineering problems. Through this portfolio, I share my research projects, simulation workflows, design automation tools, and scientific programming resources.
 
 **Education**
 
-- **Ph.D., Electrical and Computer Engineering**, Rice University · Aug 2024 – May 2029 (expected)
-- **M.S., Electrical and Computer Engineering**, Rice University · Aug 2024 – Dec 2026
-- **B.Sc., [Field]**, [University, Country] · 2018 – 2023
+- **Ph.D., Electrical and Computer Engineering**,  Rice University · Aug 2024 – May 2029 (expected)
+- **M.S., Electrical and Computer Engineering**,  Rice University · Aug 2024 – Dec 2026
+- **B.Sc., Electrical and Electronic Engineering**,  Bangladesh University of Engineering & Technology· 2018 – 2023
 
 **Research interests:** nonlinear optics · second-harmonic generation · metasurfaces · thin-film lithium tantalate · integrated photonics
 
