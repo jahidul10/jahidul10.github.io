@@ -2,7 +2,7 @@
 layout: about
 title: About Me
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ph.D. Student · <a href='https://www.ece.rice.edu/'>Electrical and Computer Engineering</a>, Rice University
 
 profile:
   align: right
@@ -27,8 +27,18 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Ph.D. student in **Electrical and Computer Engineering at Rice University**, advised by Prof. Yuji Zhao. My research is in **nonlinear optics and nanophotonics**, with a focus on thin-film lithium tantalate for compact, efficient frequency conversion.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My current work centers on **second-harmonic generation (SHG)** in X-cut lithium tantalate–on-insulator (LT/SiO₂/Si) thin films. I characterize these films with spectroscopic ellipsometry and power-dependent SHG measurements using a pulsed 800 nm laser, and use the results to extract the film's second-order nonlinear susceptibility, χ⁽²⁾. Building on this, I design and fabricate **lithium tantalate metasurfaces** that support electric and magnetic dipole resonances near 800 nm, with the goal of enhancing nonlinear light–matter interaction at the nanoscale.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My work spans the full research cycle: electromagnetic simulation and design, nanofabrication and SEM characterization, optical measurement, and data analysis.
+
+**Education**
+
+- **Ph.D., Electrical and Computer Engineering**, Rice University · Aug 2024 – May 2029 (expected)
+- **M.S., Electrical and Computer Engineering**, Rice University · Aug 2024 – Dec 2026
+- **B.Sc., [Field]**, [University, Country] · 2018 – 2023
+
+**Research interests:** nonlinear optics · second-harmonic generation · metasurfaces · thin-film lithium tantalate · integrated photonics
+
+I am always happy to connect about research and collaborations — feel free to reach out by email.
